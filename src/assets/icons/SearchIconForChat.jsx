@@ -1,0 +1,32 @@
+const SearchIconForChat = () => {
+  return (
+    <>
+      <svg
+        width="32"
+        height="32"
+        viewBox="0 0 32 32"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="15.6888"
+          cy="15.6888"
+          r="11.9847"
+          stroke="#70859C"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M24.0244 24.647L28.7231 29.3335"
+          stroke="#70859C"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </>
+  );
+};
+
+export default SearchIconForChat;
